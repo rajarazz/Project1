@@ -55,23 +55,14 @@ const Navbar = ({ handleOrderPopup }) => {
           {/* Logo and Links section */}
           <a href="#" className="flex items-center">
             <img
-              src="/logo.png"
+              src="./logo.png"
               alt="Khushbu Shoe House"
               className="h-12 w-auto"
             />
           </a>
 
           <div className="flex items-center gap-4">
-            {/* <a
-              href="#"
-              style={{ fontFamily: "KhiaraScript" }}
-              className="text-primary text-4xl sm:text-5xl tracking-wide"
-            >
-              Khushbu Shoe House
-            </a> */}
-
-
-
+          
             {/* Menu Items */}
             <div className="hidden lg:block">
               <ul className="flex items-center gap-4">
