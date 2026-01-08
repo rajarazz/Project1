@@ -19,7 +19,7 @@ import "aos/dist/aos.css";
 
 const BannerData = {
   discount: "30% OFF",
-  title: "Fine Smile",
+  title: "Trending",
   date: "1 Jan to 28 Jan",
   image: headphone,
   title2: "Puma",

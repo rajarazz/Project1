@@ -2,32 +2,29 @@ import React from "react";
 import Heading from "../Shared/Heading";
 
 // import images
-import Img1 from "../../assets/blogs/blog-1.jpg";
+import Img1 from "../../assets/blogs/blog-1.avif";
 import Img2 from "../../assets/blogs/blog-2.jpg";
-import Img3 from "../../assets/blogs/blog-3.jpg";
+import Img3 from "../../assets/blogs/blog-3.avif";
 
 const BlogData = [
   {
-    title: "How to choose perfect smartwatch",
+    title: "How to Choose the Perfect Running Shoes",
     subtitle:
-      "minima facere deserunt vero illo beatae deleniti eius dolores consequuntur, eligendi corporis maiores molestiae laudantium. Porro?",
-    published: "Jan 20, 2024 by Dilshad",
+      "Finding the right running shoes is essential for comfort, performance, and injury prevention. Consider cushioning, sole flexibility, arch support, and terrain before making your choice.",
     image: Img1,
     aosDelay: "0",
   },
   {
-    title: "How to choose perfect gadget",
+    title: "How to Choose the Perfect Shoes for Everyday Wear",
     subtitle:
-      "minima facere deserunt vero illo beatae deleniti eius dolores consequuntur, eligendi corporis maiores molestiae laudantium. Porro?",
-    published: "Jan 20, 2024 by Satya",
+      "Everyday shoes should balance style and comfort. Look for breathable materials, lightweight design, and durable soles that support long hours of use without compromising on looks.",
     image: Img2,
     aosDelay: "200",
   },
   {
-    title: "How to choose perfect VR headset",
+    title: "How to Choose the Perfect Sports Shoes",
     subtitle:
-      "minima facere deserunt vero illo beatae deleniti eius dolores consequuntur, eligendi corporis maiores molestiae laudantium. Porro?",
-    published: "Jan 20, 2024 by Sabir",
+      "Sports shoes are designed for performance. Pay attention to grip, shock absorption, ankle support, and fit to ensure maximum comfort and safety during workouts or outdoor activities.",
     image: Img3,
     aosDelay: "400",
   },
